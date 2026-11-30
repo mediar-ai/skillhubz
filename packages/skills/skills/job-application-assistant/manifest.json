@@ -1,0 +1,13 @@
+{
+  "name": "job-application-assistant",
+  "description": "Find relevant openings, apply after approval, and save the résumé used for each job.",
+  "author": "mrahmadt",
+  "tags": [
+    "job-search",
+    "resume",
+    "productivity"
+  ],
+  "category": "productivity",
+  "license": "MIT",
+  "language": "markdown"
+}
