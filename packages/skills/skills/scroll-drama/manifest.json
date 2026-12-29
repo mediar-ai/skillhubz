@@ -1,0 +1,14 @@
+{
+  "name": "scroll-drama",
+  "description": "Design cinematic websites, reversible scroll animations, kinetic typography and 3D product reveals in the existing stack.",
+  "author": "hemreduru",
+  "version": "1.0.0",
+  "tags": [
+    "web-design",
+    "frontend",
+    "scroll-animation",
+    "creative-coding",
+    "accessibility"
+  ],
+  "category": "productivity"
+}
