@@ -1,0 +1,17 @@
+{
+  "name": "health-vietnam",
+  "description": "Zero-auth Remote MCP clinical calculators (60/60 tools), 52 health quiz methodologies, and 134,700+ Vietnam medical/BHYT facilities across 15 languages (Zero-PHI, educational reference only).",
+  "author": "healthvietnam",
+  "version": "1.2.0",
+  "tags": [
+    "healthcare",
+    "clinical-tools",
+    "nutrition",
+    "mcp",
+    "vietnam",
+    "multilingual"
+  ],
+  "category": "integrations",
+  "license": "CC-BY-4.0",
+  "language": "markdown"
+}
